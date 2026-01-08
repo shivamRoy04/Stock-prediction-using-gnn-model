@@ -11,7 +11,7 @@ Git: For cloning the repository.
 Installation
 Clone the Repository
 
-git clone https://github.com/Shresth-k/THGNN_grp13.git
+git clone 
 Install Node.js Dependencies Navigate to the project root directory and install the required npm packages:
 
 npm install
